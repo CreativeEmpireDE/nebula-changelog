@@ -11,7 +11,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Streamer | Streamer können Namen und Chat der anderen für sich ausblenden. Du möchtest hier streamen? Melde dich beim Team | `/streamer an` |
 | Abwesenheit | Ob jemand abwesend ist, steht nicht mehr für alle im Chat. Nur du selbst siehst deinen Hinweis | `Du bist nun abwesend.` |
 | Namen über Spielern | Neue Farben, besser lesbar | <img src="bilder/vorschau-name.png" width="150" alt="Rang gold, Name creme"> |
-| Online-Karte | Alle Spieler online stehen in der Liste, auf der Karte bleibt jeder unsichtbar | Rechts `Players [14/200]`, darunter die RP-Namen |
+| Online-Karte | Alle Spieler online stehen in der Liste. Auf der Karte bist du unsichtbar, außer du zeigst dich selbst | `/dynmap show` zeigt dich, `/dynmap hide` versteckt dich wieder |
 | Wohnungen | Besondere Gegenstände (z. B. die Kampf-Fackel) gehen beim Setzen nicht mehr kaputt | <img src="bilder/vorschau-fackel.png" width="240" alt="Diesen Gegenstand kannst du nicht setzen, er würde dabei kaputtgehen."> |
 | Mitbewohner | Trägst du bei Wohnungen und Läden jetzt mit dem Spielernamen ein statt mit dem RP-Namen. Auch Mieter stehen dort mit Spielernamen | `/wohnung mitbewohner <Nr> dazu <Spielername>` |
 | Fäden | Lassen sich jetzt aus Wolle machen, 1 Wolle ergibt 4 Fäden | – |
