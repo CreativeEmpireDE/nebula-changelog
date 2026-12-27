@@ -5,11 +5,11 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 
 ## 28.12.2026
 
-| Bereich | Änderung | So sieht es aus |
+| Bereich | Änderung | &emsp;&emsp;&emsp;&emsp;So&nbsp;sieht&nbsp;es&nbsp;aus&emsp;&emsp;&emsp;&emsp; |
 |---|---|---|
-| Namen über Spielern | Neue Farben, besser lesbar | <img src="bilder/namen.png" width="150" alt="Rang gold, Name creme"> |
+| Namen über Spielern | Neue Farben, besser lesbar | <img src="bilder/vorschau-name.png" width="150" alt="Rang gold, Name creme"> |
 | Online-Karte | Alle Spieler online stehen in der Liste, auf der Karte bleibt jeder unsichtbar | Rechts `Players [14/200]`, darunter die RP-Namen |
-| Wohnungen | Besondere Gegenstände (z. B. die Kampf-Fackel) gehen beim Setzen nicht mehr kaputt | <img src="bilder/fackel.png" width="300" alt="Diesen Gegenstand kannst du nicht setzen, er würde dabei kaputtgehen."> |
+| Wohnungen | Besondere Gegenstände (z. B. die Kampf-Fackel) gehen beim Setzen nicht mehr kaputt | <img src="bilder/vorschau-fackel.png" width="240" alt="Diesen Gegenstand kannst du nicht setzen, er würde dabei kaputtgehen."> |
 
 ## 27.12.2026
 
