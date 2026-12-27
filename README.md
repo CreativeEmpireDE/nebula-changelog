@@ -13,6 +13,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Namen über Spielern | Neue Farben, besser lesbar | <img src="bilder/vorschau-name.png" width="150" alt="Rang gold, Name creme"> |
 | Online-Karte | Alle Spieler online stehen in der Liste, auf der Karte bleibt jeder unsichtbar | Rechts `Players [14/200]`, darunter die RP-Namen |
 | Wohnungen | Besondere Gegenstände (z. B. die Kampf-Fackel) gehen beim Setzen nicht mehr kaputt | <img src="bilder/vorschau-fackel.png" width="240" alt="Diesen Gegenstand kannst du nicht setzen, er würde dabei kaputtgehen."> |
+| Mitbewohner | Trägst du bei Wohnungen und Läden jetzt mit dem Spielernamen ein statt mit dem RP-Namen. Auch Mieter stehen dort mit Spielernamen | `/wohnung mitbewohner <Nr> dazu <Spielername>` |
 | Fäden | Lassen sich jetzt aus Wolle machen, 1 Wolle ergibt 4 Fäden | – |
 | Robben | An kalten Küsten gibt es jetzt Robben | – |
 | Tapire | Sind häufiger anzutreffen | – |
