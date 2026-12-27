@@ -11,7 +11,6 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Namen über Spielern | Neue Farben, besser lesbar | <img src="bilder/vorschau-name.png" width="150" alt="Rang gold, Name creme"> |
 | Online-Karte | Alle Spieler online stehen in der Liste, auf der Karte bleibt jeder unsichtbar | Rechts `Players [14/200]`, darunter die RP-Namen |
 | Wohnungen | Besondere Gegenstände (z. B. die Kampf-Fackel) gehen beim Setzen nicht mehr kaputt | <img src="bilder/vorschau-fackel.png" width="240" alt="Diesen Gegenstand kannst du nicht setzen, er würde dabei kaputtgehen."> |
-| Städte | Städte dürfen näher beieinander liegen, die Mindestabstände sind etwa halbiert | Stadtzentren: 15 statt 30 Chunks, Grundstücke: 8 statt 15 Chunks |
 
 <img src="bilder/vorschau-chat.png" width="450" alt="Neue Chatnachrichten: Neuankömmling, Betreten, Verlassen, Tod, Fortschritt">
 
@@ -25,6 +24,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Hilfe | `/warp hauptstadt` entfernt, den Befehl gibt es für Spieler nicht | – |
 | Yaks und Elefanten | Lassen sich jetzt wie Pferde sichern und zu dir rufen | `/pferd registrieren`, `/pferd rufen` |
 | Stadtwachen | Verfolgen Gesuchte jetzt auch querfeldein und über die Stadtgrenze hinaus | – |
+| Städte | Städte dürfen näher beieinander liegen, die Mindestabstände sind etwa halbiert | Stadtzentren: 15 statt 30 Chunks, Grundstücke: 8 statt 15 Chunks |
 
 ## 26.12.2026
 
