@@ -12,6 +12,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Abwesenheit | Ob jemand abwesend ist, steht nicht mehr für alle im Chat. Nur du selbst siehst deinen Hinweis | `Du bist nun abwesend.` |
 | Namen über Spielern | Neue Farben, besser lesbar | <img src="bilder/vorschau-name.png" width="150" alt="Rang gold, Name creme"> |
 | Online-Karte | Alle Spieler online stehen in der Liste. Auf der Karte bist du unsichtbar, außer du zeigst dich selbst | `/dynmap show` zeigt dich, `/dynmap hide` versteckt dich wieder |
+| Symbole auf der Karte | Jeder Ort hat jetzt ein eigenes Symbol. Rot sind Städte von Spielern, die Hauptstadt einer Nation hat eine Fahne. Gold sind Dungeons, Goldminen und Mandala | <img src="bilder/karte-spielerstadt.png" width="24" alt="Stadt"> <img src="bilder/karte-hauptstadt.png" width="24" alt="Hauptstadt einer Nation"> <img src="bilder/karte-dungeon.png" width="24" alt="Dungeon"> <img src="bilder/karte-goldmine.png" width="24" alt="Goldmine"> <img src="bilder/karte-spawnstadt.png" width="24" alt="Mandala"> |
 | Wohnungen | Besondere Gegenstände (z. B. die Kampf-Fackel) gehen beim Setzen nicht mehr kaputt | <img src="bilder/vorschau-fackel.png" width="240" alt="Diesen Gegenstand kannst du nicht setzen, er würde dabei kaputtgehen."> |
 | Mitbewohner | Trägst du bei Wohnungen und Läden jetzt mit dem Spielernamen ein statt mit dem RP-Namen. Auch Mieter stehen dort mit Spielernamen | `/wohnung mitbewohner <Nr> dazu <Spielername>` |
 | Fäden | Lassen sich jetzt aus Wolle machen, 1 Wolle ergibt 4 Fäden | – |
