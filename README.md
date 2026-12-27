@@ -22,6 +22,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Online-Karte | Zeigt die richtige Zahl der Spieler online, niemand ist mehr auf der Karte zu sehen | Rechts `Players [26/200]` |
 | Serverauswahl | `/hub` öffnet ein neues Menü zum Wechseln | Freebuild (Grasblock), Nebula (Netherstern), Creative (Spitzhacke) |
 | Hilfe | `/warp hauptstadt` entfernt, den Befehl gibt es für Spieler nicht | – |
+| Yaks und Elefanten | Lassen sich jetzt wie Pferde sichern und zu dir rufen | `/pferd registrieren`, `/pferd rufen` |
 
 ## 26.12.2026
 
