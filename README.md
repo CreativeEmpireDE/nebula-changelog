@@ -23,6 +23,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Serverauswahl | `/hub` öffnet ein neues Menü zum Wechseln | Freebuild (Grasblock), Nebula (Netherstern), Creative (Spitzhacke) |
 | Hilfe | `/warp hauptstadt` entfernt, den Befehl gibt es für Spieler nicht | – |
 | Yaks und Elefanten | Lassen sich jetzt wie Pferde sichern und zu dir rufen | `/pferd registrieren`, `/pferd rufen` |
+| Stadtwachen | Verfolgen Gesuchte jetzt auch querfeldein und über die Stadtgrenze hinaus | – |
 
 ## 26.12.2026
 
