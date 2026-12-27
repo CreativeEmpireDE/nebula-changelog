@@ -7,7 +7,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 
 | Bereich | Änderung | &emsp;&emsp;&emsp;&emsp;So&nbsp;sieht&nbsp;es&nbsp;aus&emsp;&emsp;&emsp;&emsp; |
 |---|---|---|
-| Chatnachrichten | Neue Farben und Symbole. Kleine Fortschritte siehst nur noch du selbst | Siehe Bild unten |
+| Chatnachrichten | Neue Farben und Symbole. Neue Spieler werden mit Namen begrüßt, kleine Fortschritte siehst nur noch du selbst | Siehe Bild unten |
 | Namen über Spielern | Neue Farben, besser lesbar | <img src="bilder/vorschau-name.png" width="150" alt="Rang gold, Name creme"> |
 | Online-Karte | Alle Spieler online stehen in der Liste, auf der Karte bleibt jeder unsichtbar | Rechts `Players [14/200]`, darunter die RP-Namen |
 | Wohnungen | Besondere Gegenstände (z. B. die Kampf-Fackel) gehen beim Setzen nicht mehr kaputt | <img src="bilder/vorschau-fackel.png" width="240" alt="Diesen Gegenstand kannst du nicht setzen, er würde dabei kaputtgehen."> |
