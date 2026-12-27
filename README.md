@@ -14,6 +14,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Fäden | Lassen sich jetzt aus Wolle machen, 1 Wolle ergibt 4 Fäden | – |
 | Robben | An kalten Küsten gibt es jetzt Robben | – |
 | Tapire | Sind häufiger anzutreffen | – |
+| Tiere | Spawnen und Despawnen von Tieren wurde überarbeitet | – |
 
 <img src="bilder/vorschau-chat.png" width="450" alt="Neue Chatnachrichten: Neuankömmling, Betreten, Verlassen, Tod, Fortschritt">
 
