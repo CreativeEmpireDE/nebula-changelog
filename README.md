@@ -24,7 +24,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Hilfe | `/warp hauptstadt` entfernt, den Befehl gibt es für Spieler nicht | – |
 | Yaks und Elefanten | Lassen sich jetzt wie Pferde sichern und zu dir rufen | `/pferd registrieren`, `/pferd rufen` |
 | Stadtwachen | Verfolgen Gesuchte jetzt auch querfeldein und über die Stadtgrenze hinaus | – |
-| Städte | Städte dürfen näher beieinander liegen, die Mindestabstände sind etwa halbiert | Stadtzentren: 15 statt 30 Chunks, Grundstücke: 8 statt 15 Chunks |
+| Städte | Städte dürfen näher beieinander liegen, die Mindestabstände sind kleiner | Stadtzentren: 20 statt 30 Chunks, Grundstücke: 8 statt 15 Chunks |
 
 ## 26.12.2026
 
