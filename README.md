@@ -8,7 +8,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Bereich | Änderung | &emsp;&emsp;&emsp;&emsp;So&nbsp;sieht&nbsp;es&nbsp;aus&emsp;&emsp;&emsp;&emsp; |
 |---|---|---|
 | Chatnachrichten | Neue Farben und Symbole. Neue Spieler werden mit Namen begrüßt, kleine Fortschritte siehst nur noch du selbst | [Siehe Bild unten](bilder/vorschau-chat.png) |
-| Streamer | Streamer können Namen und Chat der anderen für sich ausblenden. Du möchtest hier streamen? Melde dich beim Team | `/streamer an` |
+| Streamer | Streamer können Namen und Chat der anderen für sich ausblenden. Private Nachrichten schalten sie mit einem Klick aus. Du möchtest hier streamen? Melde dich beim Team | `/streamer an` |
 | Abwesenheit | Ob jemand abwesend ist, steht nicht mehr für alle im Chat. Nur du selbst siehst deinen Hinweis | `Du bist nun abwesend.` |
 | Namen über Spielern | Neue Farben, besser lesbar | <img src="bilder/vorschau-name.png" width="150" alt="Rang gold, Name creme"> |
 | Online-Karte | Alle Spieler online stehen in der Liste. Auf der Karte bist du unsichtbar, außer du zeigst dich selbst | `/dynmap show` zeigt dich, `/dynmap hide` versteckt dich wieder |
