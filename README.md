@@ -20,7 +20,8 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Tapire | Sind häufiger anzutreffen | – |
 | Tiere | Spawnen und Despawnen von Tieren wurde überarbeitet | – |
 | Pferde | Beim Freigeben bekommst du Sattel, Rüstung und Truhe samt Inhalt zurück | `/pferd freigeben` |
-| Marine | Schiffe fahren nach einem Gefecht wieder ab | – |
+| Marine | Schiffe fahren nach einem Gefecht wieder ab. Gesuchte ab ☠3 verfolgt die Marine jetzt auch an Land | – |
+| Gekaperte Schiffe | Verschwinden 15 Minuten, nachdem der letzte Spieler von Bord ist | – |
 | Minen | In der Mine der Hauptstadt und in den Goldminen wächst rund viermal so viel Eisen nach | – |
 | Hilfe | Preise berichtigt: Ein Stadtblock kostet 100 Taler (+1 % je Block, höchstens 300). Friedliche Städte zahlen zusätzlich 10 Taler pro Tag | `/hilfe preise` |
 
