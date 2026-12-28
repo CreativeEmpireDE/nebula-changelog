@@ -9,6 +9,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 |---|---|---|
 | Online-Karte | Zeigst oder versteckst du dich, kommt die Meldung auf Deutsch und du kannst mit einem Klick wieder umschalten | `» Du bist jetzt auf der Karte sichtbar. [Verstecken]` |
 | Streamer | Neues Menü: Streamer wählen selbst, ob sie Namen und Chat der anderen sehen | `/streamer` |
+| Rucksack | Beim Tod bleibt jetzt auch der Inhalt deines Rucksacks erhalten | `/rucksack` |
 
 ## 28.12.2026
 
