@@ -10,7 +10,6 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Online-Karte | Zeigst oder versteckst du dich, kommt die Meldung auf Deutsch und du kannst mit einem Klick wieder umschalten | `» Du bist jetzt auf der Karte sichtbar. [Verstecken]` |
 | Links | `/dynmaplink` führt jetzt zur Karte von Nebula. Karte, Webseite und Discord öffnest du mit einem Klick auf den Link | `Karte: https://nebula.creative-empire.de/` |
 | Streamer | Neues Menü: Streamer wählen selbst, ob sie Namen und Chat der anderen sehen | `/streamer` |
-| Rucksack | Beim Tod bleibt jetzt auch der Inhalt deines Rucksacks erhalten | `/rucksack` |
 
 ## 28.12.2026
 
@@ -32,6 +31,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Marine | Schiffe fahren nach einem Gefecht wieder ab. Gesuchte ab ☠3 verfolgt die Marine jetzt auch an Land | – |
 | Gekaperte Schiffe | Verschwinden 15 Minuten, nachdem der letzte Spieler von Bord ist | – |
 | Minen | In der Mine der Hauptstadt und in den Goldminen wächst rund viermal so viel Eisen nach | – |
+| Rucksack | Beim Tod bleibt jetzt auch der Inhalt deines Rucksacks erhalten | `/rucksack` |
 | Hilfe | Preise berichtigt: Ein Stadtblock kostet 100 Taler (+1 % je Block, höchstens 300). Friedliche Städte zahlen zusätzlich 10 Taler pro Tag | `/hilfe preise` |
 
 <img src="bilder/vorschau-chat.png" width="450" alt="Neue Chatnachrichten: Neuankömmling, Betreten, Verlassen, Tod, Fortschritt">
