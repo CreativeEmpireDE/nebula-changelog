@@ -7,7 +7,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 
 | Bereich | Änderung | So sieht es aus |
 |---|---|---|
-| Online-Karte | Die Symbole der Orte sind kleiner. Zeigst oder versteckst du dich, kommt die Meldung auf Deutsch und du kannst mit einem Klick wieder umschalten | `» Du bist jetzt auf der Karte sichtbar. [Verstecken]` |
+| Online-Karte | Zeigst oder versteckst du dich, kommt die Meldung auf Deutsch und du kannst mit einem Klick wieder umschalten | `» Du bist jetzt auf der Karte sichtbar. [Verstecken]` |
 
 ## 28.12.2026
 
