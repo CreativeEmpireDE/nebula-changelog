@@ -15,6 +15,8 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Haustiere | Fehler behoben: Gibst du deinem Hund, deiner Katze oder deinem Papagei mit einem Namensschild einen Namen, ist er jetzt wieder zu sehen. Das gilt auch für Tiere, die schon einen Namen haben | – |
 | Händler und Kontore | Ihre Namen sind jetzt gold statt weiß, so findest du sie leichter | Zum Beispiel Zoya, der Fischhändler oder das Kontor in Mandala |
 | Minen | Fehler behoben: Selbst geschmiedete Werkzeuge konnten in den Minen zerbrechen, obwohl sie noch Haltbarkeit hatten. Das passiert jetzt nicht mehr. | – |
+| Werft | Werft-Bausätze gehen beim Aufstellen nicht mehr verloren. | – |
+| Bürger | Bürgergespräche verbessert: Fragst du einen Bürger nach dem Weg, führt er dich jetzt hin. Außerdem kennen die Bürger mehr Orte und Händler in Mandala. | – |
 
 ## 28.12.2026
 
