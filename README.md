@@ -8,6 +8,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Bereich | Änderung | So sieht es aus |
 |---|---|---|
 | Online-Karte | Zeigst oder versteckst du dich, kommt die Meldung auf Deutsch und du kannst mit einem Klick wieder umschalten | `» Du bist jetzt auf der Karte sichtbar. [Verstecken]` |
+| Links | `/dynmaplink` führt jetzt zur Karte von Nebula. Karte, Webseite und Discord öffnest du mit einem Klick auf den Link | `Karte: https://nebula.creative-empire.de/` |
 | Streamer | Neues Menü: Streamer wählen selbst, ob sie Namen und Chat der anderen sehen | `/streamer` |
 | Rucksack | Beim Tod bleibt jetzt auch der Inhalt deines Rucksacks erhalten | `/rucksack` |
 
