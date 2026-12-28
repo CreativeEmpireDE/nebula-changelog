@@ -12,7 +12,6 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Streamer | Neues Menü: Streamer wählen selbst, ob sie Namen und Chat der anderen sehen | `/streamer` |
 | Handel | Ist dein Inventar voll, gehen Gegenstände beim Handeln nicht mehr verloren. Der Rest liegt vor deinen Füßen, nur du kannst ihn aufheben | `Dein Inventar ist voll. Der Rest liegt vor deinen Füßen.` |
 | Händler und Kontore | Ihre Namen sind jetzt gold statt weiß, so findest du sie leichter | Zum Beispiel Zoya, der Fischhändler oder das Kontor in Mandala |
-| Angeln | Der Tipp im Chat ist angepasst, `/fischerei` steht nicht mehr in der Befehlsliste. Fisch verkaufst du wie bisher beim Fischhändler | `Was anbeißt, hängt von Ort und Tageszeit ab.` |
 
 ## 28.12.2026
 
