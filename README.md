@@ -3,6 +3,12 @@
 Was sich auf **Creative Empire · Nebula** ändert.
 Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im Spiel.
 
+## 29.12.2026
+
+| Bereich | Änderung | So sieht es aus |
+|---|---|---|
+| Online-Karte | Die Symbole der Orte sind kleiner. Zeigst oder versteckst du dich, kommt die Meldung auf Deutsch und du kannst mit einem Klick wieder umschalten | `» Du bist jetzt auf der Karte sichtbar. [Verstecken]` |
+
 ## 28.12.2026
 
 | Bereich | Änderung | &emsp;&emsp;&emsp;&emsp;So&nbsp;sieht&nbsp;es&nbsp;aus&emsp;&emsp;&emsp;&emsp; |
