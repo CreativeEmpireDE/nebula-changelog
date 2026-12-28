@@ -10,6 +10,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Online-Karte | Zeigst oder versteckst du dich, kommt die Meldung auf Deutsch und du kannst mit einem Klick wieder umschalten | `» Du bist jetzt auf der Karte sichtbar. [Verstecken]` |
 | Links | `/dynmaplink` führt jetzt zur Karte von Nebula. Karte, Webseite und Discord öffnest du mit einem Klick auf den Link | `» Karte: nebula.creative-empire.de [Öffnen]` |
 | Streamer | Neues Menü: Streamer wählen selbst, ob sie Namen und Chat der anderen sehen | `/streamer` |
+| Handel | Ist dein Inventar voll, gehen Gegenstände beim Handeln nicht mehr verloren. Der Rest liegt vor deinen Füßen, nur du kannst ihn aufheben | `Dein Inventar ist voll. Der Rest liegt vor deinen Füßen.` |
 | Händler und Kontore | Ihre Namen sind jetzt gold statt weiß, so findest du sie leichter | Zum Beispiel Zoya, der Fischhändler oder das Kontor in Mandala |
 
 ## 28.12.2026
