@@ -12,6 +12,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Links | `/dynmaplink` führt jetzt zur Karte von Nebula. Karte, Webseite und Discord öffnest du mit einem Klick auf den Link | `» Karte: nebula.creative-empire.de [Öffnen]` |
 | Streamer | Neues Menü: Streamer wählen selbst, ob sie Namen und Chat der anderen sehen | `/streamer` |
 | Handel | Ist dein Inventar voll, gehen Gegenstände beim Handeln nicht mehr verloren. Der Rest liegt vor deinen Füßen, nur du kannst ihn aufheben | `Dein Inventar ist voll. Der Rest liegt vor deinen Füßen.` |
+| Haustiere | Fehler behoben: Gibst du deinem Hund, deiner Katze oder deinem Papagei mit einem Namensschild einen Namen, ist er jetzt wieder zu sehen. Das gilt auch für Tiere, die schon einen Namen haben | – |
 | Händler und Kontore | Ihre Namen sind jetzt gold statt weiß, so findest du sie leichter | Zum Beispiel Zoya, der Fischhändler oder das Kontor in Mandala |
 | Minen | Fehler behoben: Selbst geschmiedete Werkzeuge konnten in den Minen zerbrechen, obwohl sie noch Haltbarkeit hatten. Das passiert jetzt nicht mehr. | – |
 
