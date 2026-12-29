@@ -17,6 +17,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Minen | Fehler behoben: Selbst geschmiedete Werkzeuge konnten in den Minen zerbrechen, obwohl sie noch Haltbarkeit hatten. Das passiert jetzt nicht mehr. | – |
 | Werft | Werft-Bausätze gehen beim Aufstellen nicht mehr verloren. | – |
 | Bürger | Bürgergespräche verbessert: Fragst du einen Bürger nach dem Weg, führt er dich jetzt hin. Außerdem kennen die Bürger mehr Orte und Händler in Mandala. | – |
+| Pelzhändler | Der Pelzhändler kauft jetzt auch geangelte tote Möwen. | – |
 
 ## 28.12.2026
 
