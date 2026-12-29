@@ -8,6 +8,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Bereich | Änderung | So sieht es aus |
 |---|---|---|
 | Wohnungen und Läden | Als Mieter oder Mitbewohner kannst du jetzt Wassereimer benutzen: Wasser setzen, wieder aufnehmen und Kessel füllen | – |
+| Eisenschwerter | Fehler behoben: Schlägst du mit einem selbst geschmiedeten Schwert zu, verschwindet kein Laub mehr in der Nähe. Der Hinweis „Du hast nicht weit genug Ausgeholt!“ kommt nur noch bei der Laubharke | – |
 
 ## 29.12.2026
 
