@@ -3,6 +3,12 @@
 Was sich auf **Creative Empire · Nebula** ändert.
 Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im Spiel.
 
+## 30.12.2026
+
+| Bereich | Änderung | So sieht es aus |
+|---|---|---|
+| Wohnungen und Läden | Als Mieter oder Mitbewohner kannst du jetzt Wassereimer benutzen: Wasser setzen, wieder aufnehmen und Kessel füllen | – |
+
 ## 29.12.2026
 
 | Bereich | Änderung | So sieht es aus |
