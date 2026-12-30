@@ -3,6 +3,12 @@
 Was sich auf **Creative Empire · Nebula** ändert.
 Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im Spiel.
 
+## 31.12.2026
+
+| Bereich | Änderung | So sieht es aus |
+|---|---|---|
+| Wohnungen | Fehler behoben: Der Lochdorn des Schmieds lässt sich in der Wohnung nicht mehr versehentlich hinstellen und geht dabei nicht mehr verloren | – |
+
 ## 30.12.2026
 
 | Bereich | Änderung | So sieht es aus |
