@@ -17,6 +17,10 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Eisenschwerter | Fehler behoben: Schlägst du mit einem selbst geschmiedeten Schwert zu, verschwindet kein Laub mehr in der Nähe. Der Hinweis „Du hast nicht weit genug Ausgeholt!“ kommt nur noch bei der Laubharke | – |
 | Handel | Ändert der andere sein Angebot, nachdem du bestätigt hast, bekommst du einen Hinweis und bestätigst neu | `Das Angebot wurde geändert. Sieh es dir an und bestätige neu.` |
 | Ballisten | Fehler behoben: Ballisten hinterlassen nach Teleports keine geisterhaften Abbilder mehr | – |
+| Post | Briefe, Pakete und Aushänge am Schwarzen Brett sind viel günstiger | Brief 10 Taler, Eilbrief 40, Paket 20, Eilpaket 60, Aushang 30 pro Tag |
+| Werbung | Kostet nur noch 100 statt 500 Taler pro Tag. Der Preis ist immer gleich, egal wie viel Werbung gerade läuft | `/werbung` |
+| Eigener Kopf | Kostet nur noch 300 Taler | `/kopf` |
+| Hilfe | Preise berichtigt: Einen eigenen Shop zu erstellen und die Reise zu deiner Stadt sind kostenlos | `/hilfe preise` |
 
 ## 29.12.2026
 
