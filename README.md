@@ -19,8 +19,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Ballisten | Fehler behoben: Ballisten hinterlassen nach Teleports keine geisterhaften Abbilder mehr | – |
 | Post | Briefe, Pakete und Aushänge am Schwarzen Brett sind viel günstiger | Brief 10 Taler, Eilbrief 40, Paket 20, Eilpaket 60, Aushang 30 pro Tag |
 | Werbung | Kostet nur noch 100 statt 500 Taler pro Tag. Der Preis ist immer gleich, egal wie viel Werbung gerade läuft | `/werbung` |
-| Eigener Kopf | Kostet nur noch 300 Taler | `/kopf` |
-| Hilfe | Preise berichtigt: Einen eigenen Shop zu erstellen und die Reise zu deiner Stadt sind kostenlos | `/hilfe preise` |
+| Hilfe | Preise berichtigt: Dein eigener Kopf kostet 500 Taler, nicht 1.500. Einen eigenen Shop zu erstellen und die Reise zu deiner Stadt sind kostenlos | `/hilfe preise` |
 
 ## 29.12.2026
 
