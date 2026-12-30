@@ -10,6 +10,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Wohnungen und Läden | Als Mieter oder Mitbewohner kannst du jetzt Wassereimer benutzen: Wasser setzen, wieder aufnehmen und Kessel füllen | – |
 | Eisenschwerter | Fehler behoben: Schlägst du mit einem selbst geschmiedeten Schwert zu, verschwindet kein Laub mehr in der Nähe. Der Hinweis „Du hast nicht weit genug Ausgeholt!“ kommt nur noch bei der Laubharke | – |
 | Handel | Ändert der andere sein Angebot, nachdem du bestätigt hast, bekommst du einen Hinweis und bestätigst neu | `Das Angebot wurde geändert. Sieh es dir an und bestätige neu.` |
+| Ballisten | Fehler behoben: Ballisten hinterlassen nach Teleports keine geisterhaften Abbilder mehr | – |
 
 ## 29.12.2026
 
