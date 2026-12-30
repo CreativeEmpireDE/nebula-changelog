@@ -8,6 +8,7 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Bereich | Änderung | So sieht es aus |
 |---|---|---|
 | Wohnungen | Fehler behoben: Der Lochdorn des Schmieds lässt sich in der Wohnung nicht mehr versehentlich hinstellen und geht dabei nicht mehr verloren | – |
+| Dungeon in der Wüste | Fehler behoben: Die Angriffe der Bibliothekare haben nicht funktioniert. Jetzt wehren sie sich mit Magie, sei also vorsichtig | – |
 
 ## 30.12.2026
 
