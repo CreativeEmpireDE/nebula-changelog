@@ -3,6 +3,12 @@
 Was sich auf **Creative Empire · Nebula** ändert.
 Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im Spiel.
 
+## 01.01.2027
+
+| Bereich | Änderung | So sieht es aus |
+|---|---|---|
+| Fehler melden | Das Team kann dir jetzt auf deine Meldung antworten. Du siehst die Antwort sofort im Chat oder beim nächsten Einloggen | `Meldung ✦ Antwort vom Team zu #12 (Die Brauerei gibt kein Bier): Danke, schauen wir an` |
+
 ## 31.12.2026
 
 | Bereich | Änderung | So sieht es aus |
