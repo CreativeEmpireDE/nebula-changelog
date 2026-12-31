@@ -11,7 +11,6 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Dungeon in der Wüste | Fehler behoben: Die Angriffe der Bibliothekare haben nicht funktioniert. Jetzt wehren sie sich mit Magie, sei also vorsichtig | – |
 | Werft | Es gibt jetzt alle 16 Farben für die Segel | – |
 | Tiere | Wer ein Tier schlägt oder ein Raubtier anzuleinen versucht, wird von ihm 5 Minuten lang angegriffen, auch in Städten | – |
-| Tiere | Gezähmte Elefanten und Yaks greifen ihren Besitzer und dessen Vertraute nie an. Wer ein Raubtier-Junges anleinen will, bekommt es mit der Mutter zu tun | – |
 | Schiffe | Fehler behoben: Banner am Mast tauschen verdoppelt keine Banner mehr | – |
 
 ## 30.12.2026
