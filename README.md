@@ -8,6 +8,9 @@ Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im S
 | Bereich | Änderung | So sieht es aus |
 |---|---|---|
 | Fehler melden | Das Team kann dir jetzt auf deine Meldung antworten. Du siehst die Antwort sofort im Chat oder beim nächsten Einloggen | `Meldung ✦ Antwort vom Team zu #12 (Die Brauerei gibt kein Bier): Danke, schauen wir an` |
+| Wohnungen und Läden | Fehler behoben: Als Mieter oder Mitbewohner kannst du jetzt Rüstungsständer aufstellen, bestücken und wieder abbauen | – |
+| Spawnstadt | In Mandala kannst du jetzt mit dem Eimer Wasser schöpfen. Die Quelle bleibt dabei stehen | – |
+| Repl-Tool | Fehler behoben: Geht jetzt auch bei Treppen, Zäunen, Falltüren und Schildern aus Blasseiche, bei Treppen und Mauern aus Tuffstein und Harzziegeln, bei Kupferfalltüren und Eisenketten | – |
 
 ## 31.12.2026
 
