@@ -3,6 +3,14 @@
 Was sich auf **Creative Empire · Nebula** ändert.
 Neues wird immer nachts mit dem Neustart aktiv, das Datum ist der erste Tag im Spiel.
 
+## 02.01.2027
+
+| Bereich | Änderung | So sieht es aus |
+|---|---|---|
+| Schiffe | Schiffe schaukeln nach einem Gewitter nicht mehr weiter. Starker Seegang nur noch bei echtem Gewitter, bei Regen nur leicht | – |
+| Yaks und Elefanten | Lassen sich mit /pferd freigeben wieder in die Wildnis entlassen. Sattel und Packtaschen-Inhalt bekommst du zurück | `/pferd freigeben` |
+| Tribock | Der Tribock-Bausatz kann jetzt auf der Kogge mitfahren: Aufladen vom Boden oder vom Großen Wagen, an Deck auf einen Wagen umladen oder am Kai abladen | – |
+
 ## 01.01.2027
 
 | Bereich | Änderung | So sieht es aus |
